@@ -1,5 +1,89 @@
 [
     {
+        "name": "Cheeseburhurger",
+        "tags": [
+            "food",
+            "burger",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Cheeseburhurger.svg"
+    },
+    {
+        "name": "Clam",
+        "tags": [
+            "animals",
+            "clam",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Clam.svg"
+    },
+    {
+        "name": "Fish",
+        "tags": [
+            "animals",
+            "fish",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Fish.svg"
+    },
+    {
+        "name": "Hamburger",
+        "tags": [
+            "food",
+            "burger",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Hamburger.svg"
+    },
+    {
+        "name": "Lord PenguinJam",
+        "tags": [
+            "people",
+            "art",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Lord PenguinJam.svg"
+    },
+    {
+        "name": "Uuuuuuuuuuuuuuuu",
+        "tags": [
+            "food",
+            "pancakes",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Uuuuuuuuuuuuuuuu.svg"
+    },
+    {
         "name": "Aae-a",
         "tags": [
             "drawing"
@@ -4355,6 +4439,19 @@
         "md5ext": "b5f989e21b56af371209369c331b821e.svg",
         "rotationCenterX": 37,
         "rotationCenterY": 138
+    },
+    {
+        "name": "Dave",
+        "tags": [
+            "people",
+            "human"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/dave.svg"
     },
     {
         "name": "Ddededodediamante",
